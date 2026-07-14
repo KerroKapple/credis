@@ -1,0 +1,13 @@
+# 编译产物
+credis
+*.o
+*.out
+
+# 调试文件
+*.dSYM/
+core
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
